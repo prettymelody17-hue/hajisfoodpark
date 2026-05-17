@@ -1,0 +1,6 @@
+{
+  "name": "HAJISFOODPARK",
+  "description": "Authentic Flavors • Family Atmosphere • Late Night Food Spot in Padaparamba. Experience the best Alfaham, Shawarma, and Mandi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
